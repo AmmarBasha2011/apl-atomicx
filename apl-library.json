@@ -1,0 +1,20 @@
+{
+  "name": "atomicx",
+  "package": "atomicx",
+  "version": "1.0.0",
+  "title": "مكتبة atomicx — مكتبة atomicx للغة APL للغة APL",
+  "description": "مكتبة atomicx للغة APL. كلمات عربية للغة APL تلف حزمة atomicx.",
+  "entry": "atomicx_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "atomicx"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "atomicx"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-atomicx"
+}
