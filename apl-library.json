@@ -3,7 +3,7 @@
  "package": "atomicx",
  "version": "1.0.0",
  "title": "مكتبة atomicx للغة APL",
- "description": "مكتبة atomicx للغة APL. كلمات عربية للغة APL تلف حزمة atomicx.",
+ "description": "قيم ذرية بلا أقفال بأسماء عربية: أعداد ونصوص منطقية وعشرية، والزيادة والتحديث عليها.",
  "entry": "atomicx_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
